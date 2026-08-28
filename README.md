@@ -9,7 +9,7 @@ Microsoft Excel — for initial data exploration, preprocessing, and structure v
 
 📂 Data Source
 
-Global Superstore Dataset (Kaggle)
+Superstore Dataset (Kaggle)
 A publicly available dataset containing global sales records across multiple regions, product categories, segments, and customer demographics.
 Source: (Kaggle - Global Superstore 2016) https://www.kaggle.com/datasets/tahir1413/global-superstore-2016
 
